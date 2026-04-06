@@ -1,0 +1,25 @@
+{
+  "cv_best_f1_score": 0.6960708971376666,
+  "tuner": "optuna",
+  "tuning_objective": "f1_score",
+  "eval_metric": "aucpr",
+  "scale_pos_weight": 8.945541184479238,
+  "test_pr_auc": 0.9688170098030382,
+  "decision_threshold": 0.5,
+  "precision": 0.8432642487046632,
+  "recall": 0.9273504273504274,
+  "f1_score": 0.8833107191316146,
+  "f2_score": 0.909217877094972,
+  "confusion_matrix": [
+    [
+      4657,
+      121
+    ],
+    [
+      51,
+      651
+    ]
+  ],
+  "n_test_samples": 5480,
+  "n_test_positive": 702
+}
